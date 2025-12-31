@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year Madiha | 2026</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png" >
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="paper-texture"></div> 
+    <div class="vignette-overlay"></div>
+    
+    <div class="dust-layer-1"></div>
+    <div class="dust-layer-2"></div>
+    
+    <audio id="bg-music" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <section id="page-1" class="page visible-page">
+        <div class="content-box">
+            <h1 class="main-title">New Year <span class="year-gold">2026</span></h1>
+            <div class="divider-small"></div>
+            <p class="subtitle">Wishing you well.</p>
+            
+            <button id="btn-page-1" class="gold-btn">
+                Open Card
+            </button>
+        </div>
+    </section>
+
+    <section id="page-2" class="page hidden-page">
+        <canvas id="fireworks-canvas"></canvas>
+        
+        <div class="firework-content">
+            <img src="assets/typo.png" alt="Happy New Year" class="hny-img">
+            
+            <p class="instruction-text">(Tap screen for magic)</p>
+            
+            <button id="btn-page-2" class="gold-btn btn-glow">
+                Read Message &rarr;
+            </button>
+        </div>
+    </section>
+
+    <section id="page-3" class="page hidden-page scroll-mode">
+        <div class="paper-container">
+            
+            <h2 class="letter-head">Hey Madiha,</h2>
+            
+            <div class="letter-body">
+                <p>
+                    Happy New Year. 🎉
+                     <br><br>
+                    Umeed hai ke tum aur tumhari family safe ho aur khush ho. 😇 Meri taraf se tum sab ko aane wala saal bohat mubarak ho. ✨
+                     <br><br>
+                    Mene ye choti si website isliye banai kyun ke main abhi tere se thk se baat nahi kar pa raha, lekin mein tumhe wish kiye bagair rehna bhi nahi chahta tha. 📩 Ye meri taraf se bas ek tareeqa hai ke main apni silence maintain karte hue bhi tumhe achay tareeqay se wish kar sakoon. 🕊️
+                     <br><br>
+                    Jaisa ke tumhe pata hai, mein abhi gayab hu. Mein naraz nahi hu, mujhe bus abhi thora aur time chahiye, thori aur space chahiye apne liye. Main abhi sab se door reh kar apni mental health aur life pe focus kar raha hu. Umeed hai tum meri situation ko samjho gi. 🙏
+                     <br><br>
+                    Aur 2026 ke liye meri taraf se buht saari duayen. 🤲 Umeed hai yeh saal tumhari life ka behtareen saal ho. Tum hamesha khush raho, tarraqi karo, aur apni life mein sukoon pao. Aane wala waqt tumhare liye bohot acha ho. ✨ 
+                     <br><br>
+                    Bas yehi kehna tha. Once again, Happy New Year to you. Khush raho. ✨👋 
+                     <br><br>
+                    — Abdul Razzaq 
+                </p>
+            </div>
+
+            <div class="divider-gold"></div>
+
+            <h3 class="memories-heading">Some Memories of Us</h3>
+
+            <div class="grid-container">
+                
+                <div class="photo-frame">
+                    <img src="assets/mem1.jpg" alt="2023">
+                    <p class="caption">2023</p>
+                </div>
+                
+                <div class="photo-frame">
+                    <img src="assets/mem2.jpg" alt="2024">
+                    <p class="caption">2024</p>
+                </div>
+                
+                <div class="photo-frame">
+                    <img src="assets/mem3.jpg" alt="2025">
+                    <p class="caption">2025</p>
+                </div>
+                
+                <div class="photo-frame">
+                    <div class="text-card-content">
+                        Umeed hai 2026 tumhare liye dher saari khushiyan aur kamyabi laye. Hamesha khush raho aur aage barhti raho. Best of luck for everything. ✨.
+                    </div>
+                    <p class="caption">2026</p>
+                </div>
+
+            </div>
+
+            <button id="btn-page-3" class="gold-btn" style="margin-top: 4rem;">
+                And One Last Thing
+            </button>
+            
+            <div style="height: 100px;"></div>
+        </div>
+    </section>
+
+    <section id="page-4" class="page hidden-page">
+        <div class="content-box">
+            <p class="final-text">Take care of yourself.</p>
+            <div class="divider-small"></div>
+            <p class="signature">— Abdul Razzaq</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
